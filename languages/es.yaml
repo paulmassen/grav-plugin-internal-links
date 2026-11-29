@@ -8,11 +8,10 @@ PLUGIN_INTERNAL_LINKS:
   PREVIOUS: Anterior
   NEXT: Siguiente
   CANCEL: Cancelar
-  EDITOR_MISSING: No se encuentra el editor original. Pulsa el botón de la barra del editor y vuelve a intentarlo.
+  EDITOR_MISSING: El editor no ha proporcionado su selección. Actualiza Admin2 a la versión 2.2.18 o posterior.
   LOADING: Cargando páginas…
   INVALID_RESPONSE: Respuesta de API no válida
   PAGE_COUNT: 'Página {page} / {total}'
   CHOOSE_PAGE: Elige una página.
   NO_PAGES: No se encontraron páginas.
   LOAD_ERROR: 'No se pudieron cargar las páginas: {error}'
-  CONTENT_CHANGED: El contenido o la selección ha cambiado. Cierra esta ventana y vuelve a intentarlo.

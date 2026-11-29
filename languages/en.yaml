@@ -8,11 +8,10 @@ PLUGIN_INTERNAL_LINKS:
   PREVIOUS: Previous
   NEXT: Next
   CANCEL: Cancel
-  EDITOR_MISSING: Original editor not found. Click the button in the editor toolbar and try again.
+  EDITOR_MISSING: The editor did not provide its selection. Update Admin2 to version 2.2.18 or later.
   LOADING: Loading pages…
   INVALID_RESPONSE: Invalid API response
   PAGE_COUNT: 'Page {page} / {total}'
   CHOOSE_PAGE: Choose a page.
   NO_PAGES: No pages found.
   LOAD_ERROR: 'Unable to load pages: {error}'
-  CONTENT_CHANGED: The content or selection has changed. Close this window and try again.
