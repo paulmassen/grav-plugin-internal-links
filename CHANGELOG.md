@@ -1,3 +1,9 @@
+# 1.1.1
+## 2026-12-02
+
+1. [](#bugfix)
+    * Use a plain English plugin description in `blueprints.yaml` instead of a translation key.
+
 # 1.1.0
 ## 2026-11-29
 
